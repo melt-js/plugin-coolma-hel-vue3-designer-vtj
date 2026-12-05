@@ -1,0 +1,339 @@
+{
+  "app": {
+    "name": "plugin-coolma-hel-vue3-designer-vtj",
+    "app_group_name": "plugin-coolma-hel-vue3-designer-vtj",
+    "git_repo_url": "https://gitee.com/newgateway/vtj.git",
+    "online_version": "0.1.17",
+    "build_version": "0.1.17",
+    "platform": "unpkg",
+    "create_at": "2026-12-05T07:49:24.714Z"
+  },
+  "version": {
+    "plugin_ver": "5.4.3",
+    "extract_mode": "build",
+    "sub_app_name": "",
+    "sub_app_version": "plugin-coolma-hel-vue3-designer-vtj@0.1.17",
+    "version_tag": "0.1.17",
+    "src_map": {
+      "webDirPath": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/",
+      "htmlIndexSrc": "",
+      "extractMode": "all",
+      "iframeSrc": "",
+      "chunkCssSrcList": [
+        "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/style.css"
+      ],
+      "chunkJsSrcList": [
+        "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/index.js"
+      ],
+      "staticCssSrcList": [],
+      "staticJsSrcList": [],
+      "relativeCssSrcList": [],
+      "relativeJsSrcList": [],
+      "auxiliaryAssets": [
+        {
+          "path": "assets/@vtj/materials/assets/antdv/index.umd.js",
+          "url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/@vtj/materials/assets/antdv/index.umd.js",
+          "sha256": "3537f6d2199ae75b2eb527995decbe5de9c4101309778b810ed1de3deff0a8a7",
+          "bytes": 184606
+        },
+        {
+          "path": "assets/@vtj/materials/assets/charts/index.umd.js",
+          "url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/@vtj/materials/assets/charts/index.umd.js",
+          "sha256": "a8732a42d0322e51c7e9b6aa8c2862365089d6e8668b6fd73165913aa22a9319",
+          "bytes": 2734
+        },
+        {
+          "path": "assets/@vtj/materials/assets/element/index.umd.js",
+          "url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/@vtj/materials/assets/element/index.umd.js",
+          "sha256": "a1678de969bf4774563eeb8c8043c008667fdd2811b9c9c34409ef3960c9428f",
+          "bytes": 193311
+        },
+        {
+          "path": "assets/@vtj/materials/assets/icons/index.umd.js",
+          "url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/@vtj/materials/assets/icons/index.umd.js",
+          "sha256": "b8205f5bd7ae990d5da47815fa73ccf442d70ccdba3f8d3c5f614ca5bd84d92a",
+          "bytes": 5935
+        },
+        {
+          "path": "assets/@vtj/materials/assets/ui/index.umd.js",
+          "url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/@vtj/materials/assets/ui/index.umd.js",
+          "sha256": "9556714cda2a276dee1fa2ce112650647733848044bf18a0e75291f2584cf7e0",
+          "bytes": 55370
+        },
+        {
+          "path": "assets/@vtj/materials/assets/uni-h5/index.umd.js",
+          "url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/@vtj/materials/assets/uni-h5/index.umd.js",
+          "sha256": "fa9406a1461b11656b209964017572276dadb86d80b18a3d4beca90b2e1a1b8e",
+          "bytes": 48416
+        },
+        {
+          "path": "assets/@vtj/materials/assets/uni-ui/index.umd.js",
+          "url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/@vtj/materials/assets/uni-ui/index.umd.js",
+          "sha256": "32aed5a5dfdd8f7ac519ef5212fbafe163b552b5737371f68a2e5c758af92000",
+          "bytes": 59159
+        },
+        {
+          "path": "assets/@vtj/materials/assets/vant/index.umd.js",
+          "url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/@vtj/materials/assets/vant/index.umd.js",
+          "sha256": "769267129ff07b70318ac84ad12659e262cc31a134cd8398b81fb94b1c762a96",
+          "bytes": 149838
+        },
+        {
+          "path": "assets/@vtj/materials/deps/@vtj/charts/index.umd.js",
+          "url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/@vtj/materials/deps/@vtj/charts/index.umd.js",
+          "sha256": "1d30846981921a7ddab06e0b60931e67cc0d6eb322bc1495b762a2b00c14acd1",
+          "bytes": 3448
+        },
+        {
+          "path": "assets/@vtj/materials/deps/@vtj/icons/index.umd.js",
+          "url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/@vtj/materials/deps/@vtj/icons/index.umd.js",
+          "sha256": "5d8bb6dbeb1d19dbb7f491d462b8cae6daf4404280d0e3afe9530b69380677d5",
+          "bytes": 618774
+        },
+        {
+          "path": "assets/@vtj/materials/deps/@vtj/icons/style.css",
+          "url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/@vtj/materials/deps/@vtj/icons/style.css",
+          "sha256": "d7bc259720d0712833ccf3cf20aefa66f16e7a483bcfede19722b538cd1ff0b0",
+          "bytes": 93448
+        },
+        {
+          "path": "assets/@vtj/materials/deps/@vtj/ui/index.umd.js",
+          "url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/@vtj/materials/deps/@vtj/ui/index.umd.js",
+          "sha256": "4fbf213dd4e32ad7d995749e9f04fac235f49cf9f1368a6491b53c47b50e6a23",
+          "bytes": 239674
+        },
+        {
+          "path": "assets/@vtj/materials/deps/@vtj/ui/style.css",
+          "url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/@vtj/materials/deps/@vtj/ui/style.css",
+          "sha256": "e076a7f8194cf94f378fb09862f909d85e143995301a3c038b4161228dc790d7",
+          "bytes": 34402
+        },
+        {
+          "path": "assets/@vtj/materials/deps/@vtj/utils/index.umd.js",
+          "url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/@vtj/materials/deps/@vtj/utils/index.umd.js",
+          "sha256": "f55c392d88bf18b20f161f94b24bd9bb4b07081aa286eddaae47ee7b85d9452e",
+          "bytes": 207413
+        },
+        {
+          "path": "assets/@vtj/materials/deps/@vueuse/core/index.iife.min.js",
+          "url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/@vtj/materials/deps/@vueuse/core/index.iife.min.js",
+          "sha256": "818ca67d2bb32e1b722e51d1240843df8d1d7038f7c68df05ce46d93f11991aa",
+          "bytes": 117480
+        },
+        {
+          "path": "assets/@vtj/materials/deps/@vueuse/shared/index.iife.min.js",
+          "url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/@vtj/materials/deps/@vueuse/shared/index.iife.min.js",
+          "sha256": "b57f23be15dd804d53065134e49afdda72aafeeeaa032c8609ffbddb9ff82ac2",
+          "bytes": 21581
+        },
+        {
+          "path": "assets/@vtj/materials/deps/ant-design-vue/antd.min.js",
+          "url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/@vtj/materials/deps/ant-design-vue/antd.min.js",
+          "sha256": "cfd818a644f608acb1460f8fd4bbb9f1585e877a6fdb9606c3dd36a745289172",
+          "bytes": 1747331
+        },
+        {
+          "path": "assets/@vtj/materials/deps/ant-design-vue/dayjs/dayjs.min.js",
+          "url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/@vtj/materials/deps/ant-design-vue/dayjs/dayjs.min.js",
+          "sha256": "0198dd0b1f760cded169c7e7ff7eaf56bc36c4c22c7c9b7c683e59437ed8700e",
+          "bytes": 7161
+        },
+        {
+          "path": "assets/@vtj/materials/deps/ant-design-vue/dayjs/locale/zh-cn.js",
+          "url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/@vtj/materials/deps/ant-design-vue/dayjs/locale/zh-cn.js",
+          "sha256": "d93b074de4a1f0b5b7de810b1b4a7d180c6af6011b1f31a4455ca34e3411947b",
+          "bytes": 1463
+        },
+        {
+          "path": "assets/@vtj/materials/deps/ant-design-vue/dayjs/plugin/advancedFormat.js",
+          "url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/@vtj/materials/deps/ant-design-vue/dayjs/plugin/advancedFormat.js",
+          "sha256": "6f9ca609c4af60f2a03033e72dec5714f4f8e7b240381934040f547a0282463f",
+          "bytes": 1098
+        },
+        {
+          "path": "assets/@vtj/materials/deps/ant-design-vue/dayjs/plugin/customParseFormat.js",
+          "url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/@vtj/materials/deps/ant-design-vue/dayjs/plugin/customParseFormat.js",
+          "sha256": "b199a58d0fbbdc519a072eb9b140a2ca3d4775ea1b054a0c0e5aeed86603c941",
+          "bytes": 3879
+        },
+        {
+          "path": "assets/@vtj/materials/deps/ant-design-vue/dayjs/plugin/localeData.js",
+          "url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/@vtj/materials/deps/ant-design-vue/dayjs/plugin/localeData.js",
+          "sha256": "16e8ff612ead60f8c36e8045c486e4320acd5e53e61db7d644d343236248e78a",
+          "bytes": 2083
+        },
+        {
+          "path": "assets/@vtj/materials/deps/ant-design-vue/dayjs/plugin/quarterOfYear.js",
+          "url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/@vtj/materials/deps/ant-design-vue/dayjs/plugin/quarterOfYear.js",
+          "sha256": "ac0de30250d6ae30a9c230efaace353a0914a461ac86e5e8c7c27b4ab37bd560",
+          "bytes": 772
+        },
+        {
+          "path": "assets/@vtj/materials/deps/ant-design-vue/dayjs/plugin/weekday.js",
+          "url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/@vtj/materials/deps/ant-design-vue/dayjs/plugin/weekday.js",
+          "sha256": "c5ffac8fb7deb86ff2920f6a4f123f9053ced09c81f6e784bf3b60b63ac49b96",
+          "bytes": 427
+        },
+        {
+          "path": "assets/@vtj/materials/deps/ant-design-vue/dayjs/plugin/weekOfYear.js",
+          "url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/@vtj/materials/deps/ant-design-vue/dayjs/plugin/weekOfYear.js",
+          "sha256": "fb7e9b4b213b2b7294fd5236bb4878b62e688292cf2c07745f0c7ff00762833f",
+          "bytes": 775
+        },
+        {
+          "path": "assets/@vtj/materials/deps/ant-design-vue/dayjs/plugin/weekYear.js",
+          "url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/@vtj/materials/deps/ant-design-vue/dayjs/plugin/weekYear.js",
+          "sha256": "c3e73c56b2351e2bb14fd79bca54c6af4048202e77ce6da529785a85edb65ba1",
+          "bytes": 395
+        },
+        {
+          "path": "assets/@vtj/materials/deps/ant-design-vue/reset.css",
+          "url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/@vtj/materials/deps/ant-design-vue/reset.css",
+          "sha256": "76d99c4599dd3918bdee15703de7a9f0cc7fc490b4f55fc0ef02538b522e5109",
+          "bytes": 3713
+        },
+        {
+          "path": "assets/@vtj/materials/deps/echarts/echarts.min.js",
+          "url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/@vtj/materials/deps/echarts/echarts.min.js",
+          "sha256": "bf4a223524e40b77c304bec67e1222cf551f14880cf42c69dc046558e11c07b1",
+          "bytes": 1034102
+        },
+        {
+          "path": "assets/@vtj/materials/deps/element-plus/dark/css-vars.css",
+          "url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/@vtj/materials/deps/element-plus/dark/css-vars.css",
+          "sha256": "28e7253e91dab71d259970d7c2b21674ceffa29fa446f5968a40933215161600",
+          "bytes": 2946
+        },
+        {
+          "path": "assets/@vtj/materials/deps/element-plus/index.css",
+          "url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/@vtj/materials/deps/element-plus/index.css",
+          "sha256": "aac0da859b93df17dc3eda4223a0a41cda823f0a66668415fae587c2633e76d4",
+          "bytes": 352624
+        },
+        {
+          "path": "assets/@vtj/materials/deps/element-plus/index.full.min.js",
+          "url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/@vtj/materials/deps/element-plus/index.full.min.js",
+          "sha256": "7b9d4f1e1bd75ab4975cec91b6d7db835289174e1ee1b6b20a28ec43b8551456",
+          "bytes": 1019407
+        },
+        {
+          "path": "assets/@vtj/materials/deps/element-plus/zh-cn.js",
+          "url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/@vtj/materials/deps/element-plus/zh-cn.js",
+          "sha256": "30173b54fa135d2a3338ae2f7872b55259f07e8b4a899beec20cb18812996f88",
+          "bytes": 5192
+        },
+        {
+          "path": "assets/@vtj/materials/deps/hotkeys-js/hotkeys.min.js",
+          "url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/@vtj/materials/deps/hotkeys-js/hotkeys.min.js",
+          "sha256": "09fc336a3195d89052e65a46565b0cdb47aa1969c3093e9d639b8c7c25d09d40",
+          "bytes": 7650
+        },
+        {
+          "path": "assets/@vtj/materials/deps/mockjs/mock-min.js",
+          "url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/@vtj/materials/deps/mockjs/mock-min.js",
+          "sha256": "2b2031b120cf5c4531dbe3627c9a0fa3e6b04dbe38cd69101f6adb7f88239d27",
+          "bytes": 139571
+        },
+        {
+          "path": "assets/@vtj/materials/deps/pinia/pinia.iife.js",
+          "url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/@vtj/materials/deps/pinia/pinia.iife.js",
+          "sha256": "1a0e1e070af8af8b8aff3560293c2c6193ec6ecf436cf5069c51de569e33304b",
+          "bytes": 75723
+        },
+        {
+          "path": "assets/@vtj/materials/deps/pinia/pinia.iife.prod.js",
+          "url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/@vtj/materials/deps/pinia/pinia.iife.prod.js",
+          "sha256": "89db948065d3b3ea61bedf4c612f7f14f7ac6b36428534803a2caa054f3da5b5",
+          "bytes": 5296
+        },
+        {
+          "path": "assets/@vtj/materials/deps/vue-i18n/vue-i18n.global.js",
+          "url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/@vtj/materials/deps/vue-i18n/vue-i18n.global.js",
+          "sha256": "49acb714c459920654ef8241b0e8367ffb413d6ff9f66f336fbfd1e1b9b9b1b8",
+          "bytes": 229165
+        },
+        {
+          "path": "assets/@vtj/materials/deps/vue-i18n/vue-i18n.global.prod.js",
+          "url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/@vtj/materials/deps/vue-i18n/vue-i18n.global.prod.js",
+          "sha256": "10729e32a1285b3a10ebf2c527cb7796bc32d30a8d1214c542ac2e2a143ec79d",
+          "bytes": 51244
+        },
+        {
+          "path": "assets/@vtj/materials/deps/vue-router/vue-router.global.js",
+          "url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/@vtj/materials/deps/vue-router/vue-router.global.js",
+          "sha256": "a7908df51966e554fbbd959746a69725ffa51e5ea021a04c6f645d081d24c0b0",
+          "bytes": 115739
+        },
+        {
+          "path": "assets/@vtj/materials/deps/vue-router/vue-router.global.prod.js",
+          "url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/@vtj/materials/deps/vue-router/vue-router.global.prod.js",
+          "sha256": "71505f07492774a24202b07d1409652791845594d9846513d22310ac38fa0619",
+          "bytes": 27401
+        },
+        {
+          "path": "assets/@vtj/materials/deps/vue/vue.global.js",
+          "url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/@vtj/materials/deps/vue/vue.global.js",
+          "sha256": "14625269265de97b5c344b8fcfb7136c0c9ab09f7dbadc909a4967d14eca05fb",
+          "bytes": 591450
+        },
+        {
+          "path": "assets/@vtj/materials/deps/vue/vue.global.prod.js",
+          "url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/@vtj/materials/deps/vue/vue.global.prod.js",
+          "sha256": "45c5186437878319a4b86339f475e8e2f0b27e1752f9e6387ebb15854425847f",
+          "bytes": 166624
+        },
+        {
+          "path": "assets/@vtj/materials/deps/vxe-table/index.umd.min.js",
+          "url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/@vtj/materials/deps/vxe-table/index.umd.min.js",
+          "sha256": "93ae662d194cd93647121ef40b940172ec07fff660a5415e616e297b8bcdc7eb",
+          "bytes": 440675
+        },
+        {
+          "path": "assets/@vtj/materials/deps/vxe-table/style.min.css",
+          "url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/@vtj/materials/deps/vxe-table/style.min.css",
+          "sha256": "ec626296942ca8605962c41365842d6b2d29ba7226b2c23a3ec3f1168ecd2b97",
+          "bytes": 226317
+        },
+        {
+          "path": "assets/@vtj/materials/deps/xe-utils/xe-utils.umd.min.js",
+          "url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/@vtj/materials/deps/xe-utils/xe-utils.umd.min.js",
+          "sha256": "b5fe34c7632f82bb1a263ee646c4688540f722d6813fecd111ea7104993642ca",
+          "bytes": 32652
+        },
+        {
+          "path": "assets/coder.js",
+          "url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/coder.js",
+          "sha256": "8ab1aa4b316488f07867a75f9b074da2bdc2a7d46d33148a9cdafeba373b30bb",
+          "bytes": 1089385
+        }
+      ],
+      "headAssetList": [
+        {
+          "tag": "script",
+          "append": true,
+          "attrs": {
+            "src": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/assets/index.js",
+            "defer": "defer"
+          }
+        }
+      ],
+      "bodyAssetList": []
+    },
+    "html_content": "",
+    "create_at": "2026-12-05T07:49:24.714Z",
+    "desc": "HEL VTJ 设计器：用 npm 正式发布版本替代 workspace 协议，可作为 HEL 远程视图引入",
+    "view": {
+      "schema_version": 3,
+      "kind": "view",
+      "descriptor_url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/view.json",
+      "descriptor_sha256": "8c5e273dade5d231970b7f9dee3f8aaa4e55f7c9179b41d3bed3bd1e4240ee3d",
+      "id": "plugin-coolma-hel-vue3-designer-vtj",
+      "runtime": "vue3",
+      "view_api_range": "^1.0.0",
+      "targets": [
+        "window"
+      ],
+      "export_name": "viewDefinition"
+    }
+  }
+}

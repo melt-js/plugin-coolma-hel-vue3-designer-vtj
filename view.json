@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 3,
+  "kind": "view",
+  "id": "plugin-coolma-hel-vue3-designer-vtj",
+  "name": "VTJ 设计器",
+  "description": "基于 VTJ.PRO 的低代码设计器，接管顶栏下方内容区；支持页面可视化编排、源码查看，AI 生成页面走宿主大模型通道。",
+  "compatibility": {
+    "hostId": "coolma.desktop.vue3",
+    "viewApiRange": "^1.0.0",
+    "runtime": "vue3",
+    "vueRange": ">=3.5.0 <4.0.0"
+  },
+  "targets": [
+    {
+      "id": "window",
+      "layout": "VtjDesignerLayout",
+      "role": "view",
+      "required": true,
+      "description": "接管顶栏下方内容区，保留宿主顶栏及内置视图切换入口"
+    }
+  ],
+  "entry": {
+    "title": "VTJ 设计器",
+    "icon": "dashboard",
+    "order": 3
+  },
+  "capabilities": [
+    "ai:chat",
+    "history:store",
+    "user:current"
+  ],
+  "exports": {
+    "viewDefinition": "viewDefinition",
+    "layout": "VtjDesignerLayout"
+  },
+  "slots": [],
+  "assets": [],
+  "attribution": {
+    "upstream": "https://gitee.com/newgateway/vtj.git",
+    "author": "VTJ.PRO",
+    "version": "0.20.13"
+  },
+  "distribution": {
+    "visibility": "public",
+    "publish": true,
+    "offline": true,
+    "note": "GitHub Pages 静态产物公开分发：https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/"
+  },
+  "license": {
+    "code": "MIT",
+    "note": "保留 vtj 上游 MIT 许可声明。"
+  },
+  "version": "0.1.17"
+}
