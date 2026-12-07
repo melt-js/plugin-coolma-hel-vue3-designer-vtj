@@ -3,17 +3,17 @@
     "name": "plugin-coolma-hel-vue3-designer-vtj",
     "app_group_name": "plugin-coolma-hel-vue3-designer-vtj",
     "git_repo_url": "https://gitee.com/newgateway/vtj.git",
-    "online_version": "0.1.18",
-    "build_version": "0.1.18",
+    "online_version": "0.1.22",
+    "build_version": "0.1.22",
     "platform": "unpkg",
-    "create_at": "2026-12-07T06:10:33.696Z"
+    "create_at": "2026-12-07T11:11:21.142Z"
   },
   "version": {
     "plugin_ver": "5.4.3",
     "extract_mode": "build",
     "sub_app_name": "",
-    "sub_app_version": "plugin-coolma-hel-vue3-designer-vtj@0.1.18",
-    "version_tag": "0.1.18",
+    "sub_app_version": "plugin-coolma-hel-vue3-designer-vtj@0.1.22",
+    "version_tag": "0.1.22",
     "src_map": {
       "webDirPath": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/",
       "htmlIndexSrc": "",
@@ -320,13 +320,13 @@
       "bodyAssetList": []
     },
     "html_content": "",
-    "create_at": "2026-12-07T06:10:33.696Z",
+    "create_at": "2026-12-07T11:11:21.142Z",
     "desc": "HEL VTJ 设计器：用 npm 正式发布版本替代 workspace 协议，可作为 HEL 远程视图引入",
     "view": {
       "schema_version": 3,
       "kind": "view",
       "descriptor_url": "https://melt-js.github.io/plugin-coolma-hel-vue3-designer-vtj/view.json",
-      "descriptor_sha256": "e131295ca92e5c8e26470e21173b485b33ffc2f01be8769c31731ec1f4d8f70f",
+      "descriptor_sha256": "cbcac2f7f92dd54d2b3a227c7b9d310e15ce11c70da4e3967f55f68ff043faf5",
       "id": "plugin-coolma-hel-vue3-designer-vtj",
       "runtime": "vue3",
       "view_api_range": "^1.0.0",
