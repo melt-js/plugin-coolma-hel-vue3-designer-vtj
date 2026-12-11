@@ -6,7 +6,7 @@
     "online_version": "0.1.32",
     "build_version": "0.1.32",
     "platform": "unpkg",
-    "create_at": "2026-12-11T15:23:03.724Z"
+    "create_at": "2026-12-11T23:55:03.252Z"
   },
   "version": {
     "plugin_ver": "5.4.3",
@@ -320,7 +320,7 @@
       "bodyAssetList": []
     },
     "html_content": "",
-    "create_at": "2026-12-11T15:23:03.724Z",
+    "create_at": "2026-12-11T23:55:03.252Z",
     "desc": "HEL VTJ 设计器：用 npm 正式发布版本替代 workspace 协议，可作为 HEL 远程视图引入",
     "view": {
       "schema_version": 3,
